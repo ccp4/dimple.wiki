@@ -1,5 +1,4 @@
 A list of crystallization contaminants deposited in PDB that we (plan to) use for quick screening.
-Probably as a part of MX pipeline called Dimple.
 
 The initial version of the list is taken from Table 1 of
 [E. Niedzialkowska et al., Protein Science, 25, 720 (2016)](http://onlinelibrary.wiley.com/doi/10.1002/pro.2861/full).
