@@ -54,3 +54,7 @@ Like in the original paper, PDB IDs should be selected to represent **distinct**
 
 * Lysozyme - 4TWS, 4PRQ, 1AKI
 * DNase protein - 2A40
+
+#### SIMBAD proteins
+
+* Phosphate-Binding Protein from Stenotrophomonas maltophilia - 5JK4
