@@ -31,6 +31,8 @@ Like in the original paper, PDB IDs should be selected to represent **distinct**
 * Cu/Zn-superoxide dismutase (Cu/Zn-SODM) - 1ESO
 * Chloramphenicol-O-acetyl transferase (CAT) - 1Q23
 * Host factor-I protein (Hfq) - 3VU3
+* Porin (OmpF) - TBD
+* GroEL Chaperonin (GROEL) - 1GRL
 
 #### Proteases
 
