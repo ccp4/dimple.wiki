@@ -59,3 +59,4 @@ Like in the original paper, PDB IDs should be selected to represent **distinct**
 #### SIMBAD proteins
 
 * Phosphate-Binding Protein from Stenotrophomonas maltophilia - 5JK4
+* Crystal structure of E Coli Hfq - 4RCB
