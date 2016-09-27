@@ -14,11 +14,14 @@ Anything missing from the list below? Either email wojdyr@gmail.com or edit it y
 #### Affinity, solubility, anti-aggregation tags
 
 * `MALE_ECOLI` Maltose-binding protein (MBP) - 1LLS, 1MPB, 3PUW, 3SEU, 4KYC
+* `MALE_ECO57`
 * `GST26_SCHJA` Glutathione-S-transferase (GST) - 4ECB
 * `THIO_ECOLI` Thioredoxin (Trx) - 1F6M, 2AJQ, 2H73, 4HU9, 4X43
 * `NUSA_ECOLI` N-Utilization substance (NusA) - 1U9L, 1WCN, 2KWP, 4MTN
+* `NUSG_ECOLI`
 * `SUMO1_HUMAN` Small ubiquitin related modifier 1 (SUMO1) - 2UYZ, 1Z5S, 4WJQ, 2IO2
 * `DHAA_RHORH` Haloalkane dehalogenase - 4E46
+* `BCCP_ECOLI`
 
 #### *E. coli* native proteins
 
@@ -34,18 +37,47 @@ Anything missing from the list below? Either email wojdyr@gmail.com or edit it y
 * `SODC_ECOLI` Cu/Zn-superoxide dismutase (Cu/Zn-SODM) - 1ESO
 * `CAT_ECOLX` Chloramphenicol-O-acetyl transferase (CAT) - 1Q23
 * `HFQ_ECOLI` Host factor-I protein (Hfq) - 3VU3, 4RCB
+* `CATE_ECOLI`
 * `OMPF_ECOLI` Porin (OmpF) -
 * `CH60_ECOLI` GroEL Chaperonin (GROEL) - 1SS8, 1SVT, 1SX3
+* `IPYR_ECOLI`
+* `TKT1_ECOLI`
+* `KDSA_ECOLI`
+* `SLYD_ECOLI`
+* `DHSC_ECOLI`
+* `ACRB_ECOLI`
+* `KPYK1_ECOLI`
+* `SYK2_ECOLI`
+* `SYA_ECOLI`
+* `KATG_ECOLI`
+* `BFR_ECOLI`
+* `DEGS_ECOLI`
+* `TPIS_ECOLI`
+* `GATD_ECOLI`
+* `ARCA_ECOLI`
+* `LACI_ECOLI`
+* `RS15_ECOLI`
+* `AGAL_ECOLI`
+* `G6PD_ECOLI`
+* `ARGE_ECOLI`
+* `OMPF_ECOLI`
+
+#### Yeast native proteins
+
+* `ADH1_YEAST`
+* `PNC1_YEAST`
 
 #### Proteases
 
 * `POLG_TEV` Tobacco etch virus (TEV) - 1LVM
 * `POLG_HRV2` Rhinovirus 3C protease - 1CQQ
+* `POLG_HRV14`
 * `ULP1_YEAST` SUMO protease C-terminal domain - 2HL9
 * `ENTK_BOVIN` Enterokinase - 1EKB
 * `TRY1_BOVIN` Trypsin - 3UY9
 * `CTRA_BOVIN` Chymotrypsin - 1GGD
 * `THRB_HUMAN` Thrombin (active form) - 3SQE, 1MH0, 4H6T
+* `THRB_BOVIN`
 * `THER_BACTH` Thermolysin - 4D9W
 * `PRTK_ENGAL` Proteinase K - 3DVS
 * `PEPA_PIG` Pepsin - 5PEP
@@ -53,13 +85,13 @@ Anything missing from the list below? Either email wojdyr@gmail.com or edit it y
 * `PLMP_GRIFR` LysN Peptidyl-Lys metalloendopeptidase - 1GE7
 * `LYSC_LYSEN` Lysyl endopeptidase - 4NSY
 * `FA10_BOVIN` Factor Xa - 1KIG
+* `FA10_HUMAN`
 
 #### Exogenous proteins
 
 * `LYSC_CHICK` Lysozyme - 4TWS, 4PRQ, 1AKI
-* `DNAS1_BOVIN` DNase protein - 2A40
+* `DNAS1_BOVIN` DNase protein - 2A40, 2A41, 2A42, 3W3D
 
 #### SIMBAD proteins
 
 * `n/a` Phosphate-Binding Protein from Stenotrophomonas maltophilia - 5JK4
-
