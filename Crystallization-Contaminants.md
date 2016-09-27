@@ -88,4 +88,4 @@ Anything missing from the list below? Either email wojdyr@gmail.com or edit it y
 * `OMPF_ECOLI`
 * `ADH1_YEAST`
 * `PNC1_YEAST`
-* `n/a` Phosphate-Binding Protein from Stenotrophomonas maltophilia - 5JK4
+* `_STRM5` Phosphate-Binding Protein from Stenotrophomonas maltophilia - 5JK4
