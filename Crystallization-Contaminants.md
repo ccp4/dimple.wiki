@@ -11,6 +11,7 @@ UniProtKB entry names are added for easier cross-checking with the [ContaMiner l
 
 Anything missing from the list below? Either email wojdyr@gmail.com or edit it yourself. You should see the [Edit] button when logged to GitHub.
 
+
 #### Affinity, solubility, anti-aggregation tags
 
 * `MALE_ECOLI` Maltose-binding protein (MBP) - 1LLS, 1MPB, 3PUW, 3SEU, 4KYC
@@ -23,7 +24,31 @@ Anything missing from the list below? Either email wojdyr@gmail.com or edit it y
 * `DHAA_RHORH` Haloalkane dehalogenase - 4E46
 * `BCCP_ECOLI`
 
-#### *E. coli* native proteins
+
+#### Proteases and exogenous proteins added during purification or crystallization
+
+* `POLG_TEV` Tobacco etch virus (TEV) - 1LVM
+* `POLG_HRV2` Rhinovirus 3C protease - 1CQQ
+* `POLG_HRV14`
+* `ULP1_YEAST` SUMO protease C-terminal domain - 2HL9
+* `ENTK_BOVIN` Enterokinase - 1EKB
+* `TRY1_BOVIN` Trypsin - 3UY9
+* `CTRA_BOVIN` Chymotrypsin - 1GGD
+* `THRB_HUMAN` Thrombin (active form) - 3SQE, 1MH0, 4H6T
+* `THRB_BOVIN`
+* `THER_BACTH` Thermolysin - 4D9W
+* `PRTK_ENGAL` Proteinase K - 3DVS
+* `PEPA_PIG` Pepsin - 5PEP
+* `ELNE_HUMAN` Neutrophil elastase - 5ABW
+* `PLMP_GRIFR` LysN Peptidyl-Lys metalloendopeptidase - 1GE7
+* `LYSC_LYSEN` Lysyl endopeptidase - 4NSY
+* `FA10_BOVIN` Factor Xa - 1KIG
+* `FA10_HUMAN`
+* `LYSC_CHICK` Lysozyme - 4TWS, 4PRQ, 1AKI
+* `DNAS1_BOVIN` DNase protein - 2A40, 2A41, 2A42, 3W3D
+
+
+#### Host proteins
 
 * `ZINT_ECOLI` Metal-binding lipocalin (YodA) - 1OEJ, 4TNN
 * `CAN_ECOLI` Carbonic anhydrase (YadF) - 2ESF
@@ -61,37 +86,6 @@ Anything missing from the list below? Either email wojdyr@gmail.com or edit it y
 * `G6PD_ECOLI`
 * `ARGE_ECOLI`
 * `OMPF_ECOLI`
-
-#### Yeast native proteins
-
 * `ADH1_YEAST`
 * `PNC1_YEAST`
-
-#### Proteases
-
-* `POLG_TEV` Tobacco etch virus (TEV) - 1LVM
-* `POLG_HRV2` Rhinovirus 3C protease - 1CQQ
-* `POLG_HRV14`
-* `ULP1_YEAST` SUMO protease C-terminal domain - 2HL9
-* `ENTK_BOVIN` Enterokinase - 1EKB
-* `TRY1_BOVIN` Trypsin - 3UY9
-* `CTRA_BOVIN` Chymotrypsin - 1GGD
-* `THRB_HUMAN` Thrombin (active form) - 3SQE, 1MH0, 4H6T
-* `THRB_BOVIN`
-* `THER_BACTH` Thermolysin - 4D9W
-* `PRTK_ENGAL` Proteinase K - 3DVS
-* `PEPA_PIG` Pepsin - 5PEP
-* `ELNE_HUMAN` Neutrophil elastase - 5ABW
-* `PLMP_GRIFR` LysN Peptidyl-Lys metalloendopeptidase - 1GE7
-* `LYSC_LYSEN` Lysyl endopeptidase - 4NSY
-* `FA10_BOVIN` Factor Xa - 1KIG
-* `FA10_HUMAN`
-
-#### Exogenous proteins
-
-* `LYSC_CHICK` Lysozyme - 4TWS, 4PRQ, 1AKI
-* `DNAS1_BOVIN` DNase protein - 2A40, 2A41, 2A42, 3W3D
-
-#### SIMBAD proteins
-
 * `n/a` Phosphate-Binding Protein from Stenotrophomonas maltophilia - 5JK4
