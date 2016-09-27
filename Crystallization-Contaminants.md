@@ -33,33 +33,33 @@ Anything missing from the list below? Either email wojdyr@gmail.com or edit it y
 * `ARNA_ECOLI` Formyl transferase (YfbG, ArnA) - 1U9J, 1YRW, 1Z7E, 2BLN, 4WKG
 * `SODC_ECOLI` Cu/Zn-superoxide dismutase (Cu/Zn-SODM) - 1ESO
 * `CAT_ECOLX` Chloramphenicol-O-acetyl transferase (CAT) - 1Q23
-* `HFQ_ECOLI` Host factor-I protein (Hfq) - 3VU3
-* Porin (OmpF) -
+* `HFQ_ECOLI` Host factor-I protein (Hfq) - 3VU3, 4RCB
+* `OMPF_ECOLI` Porin (OmpF) -
 * `CH60_ECOLI` GroEL Chaperonin (GROEL) - 1SS8, 1SVT, 1SX3
 
 #### Proteases
 
-* `` Tobacco etch virus (TEV) - 1LVM
-* `` Rhinovirus 3C protease - 1CQQ
-* `` SUMO protease C-terminal domain - 2HL9
-* `` Enterokinase - 1EKB
-* `` Trypsin - 3UY9
-* `` Chymotrypsin - 1GGD
-* `` Thrombin (active form) - 3SQE, 1MH0, 4H6T
-* `` Thermolysin - 4D9W
-* `` Proteinase K - 3DVS
-* `` Pepsin - 5PEP
-* `` Neutrophil elastase - 5ABW
-* `` LysN Peptidyl-Lys metalloendopeptidase - 1GE7
-* `` Lysyl endopeptidase - 4NSY
-* `` Factor Xa - 1KIG
+* `POLG_TEV` Tobacco etch virus (TEV) - 1LVM
+* `POLG_HRV2` Rhinovirus 3C protease - 1CQQ
+* `ULP1_YEAST` SUMO protease C-terminal domain - 2HL9
+* `ENTK_BOVIN` Enterokinase - 1EKB
+* `TRY1_BOVIN` Trypsin - 3UY9
+* `CTRA_BOVIN` Chymotrypsin - 1GGD
+* `THRB_HUMAN` Thrombin (active form) - 3SQE, 1MH0, 4H6T
+* `THER_BACTH` Thermolysin - 4D9W
+* `PRTK_ENGAL` Proteinase K - 3DVS
+* `PEPA_PIG` Pepsin - 5PEP
+* `ELNE_HUMAN` Neutrophil elastase - 5ABW
+* `PLMP_GRIFR` LysN Peptidyl-Lys metalloendopeptidase - 1GE7
+* `LYSC_LYSEN` Lysyl endopeptidase - 4NSY
+* `FA10_BOVIN` Factor Xa - 1KIG
 
 #### Exogenous proteins
 
-* `` Lysozyme - 4TWS, 4PRQ, 1AKI
-* `` DNase protein - 2A40
+* `LYSC_CHICK` Lysozyme - 4TWS, 4PRQ, 1AKI
+* `DNAS1_BOVIN` DNase protein - 2A40
 
 #### SIMBAD proteins
 
-* Phosphate-Binding Protein from Stenotrophomonas maltophilia - 5JK4
-* Crystal structure of E Coli Hfq - 4RCB
+* `n/a` Phosphate-Binding Protein from Stenotrophomonas maltophilia - 5JK4
+
