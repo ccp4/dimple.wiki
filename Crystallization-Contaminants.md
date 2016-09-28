@@ -26,7 +26,7 @@ Or email wojdyr@gmail.com. Or contact authors of the two lists above.
 * `MALE_ECO57`
 * `GST26_SCHJA` Glutathione-S-transferase (GST) - 4ECB
 * `THIO_ECOLI` Thioredoxin (Trx) - 1F6M, 2AJQ, 2H73, 4HU9, 4X43
-* `NUSA_ECOLI` N-Utilization substance (NusA) - 1U9L, 1WCN, 2KWP, 4MTN
+* `NUSA_ECOLI` N-Utilization substance (NusA) - 1U9L, 4MTN
 * `NUSG_ECOLI`
 * `SUMO1_HUMAN` Small ubiquitin related modifier 1 (SUMO1) - 2UYZ, 1Z5S, 4WJQ, 2IO2
 * `DHAA_RHORH` Haloalkane dehalogenase - 4E46
