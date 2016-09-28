@@ -1,21 +1,23 @@
 A list of crystallization contaminants deposited in PDB that we (plan to) use for quick screening.
 
-The initial version of the list is taken from Table 1 of
-[E. Niedzialkowska et al., Protein Science, 25, 720 (2016)](http://onlinelibrary.wiley.com/doi/10.1002/pro.2861/full).
-We are grateful to the authors for compiling the neat table. Previously, the usually referred to resource
+It's mostly based on
+a [list from E. Niedzialkowska *et al.*](http://bioreproducibility.org/pages/protein_purification_artifacts/mr_codes)
+and
+a [list from the ContaMiner project](https://strube.cbrc.kaust.edu.sa/contaminer/contaminants).
+
+We are grateful to the authors for compiling neat lists. Previously, the usually referred to resource
 was [this summary](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=ccp4bb;7fe15483.1006) from ccp4bb (2010).
-Currently, the ContaMiner project, announced in 2016, maintains much longer
-[list](https://strube.cbrc.kaust.edu.sa/contaminer/contaminants)
-of contaminants, but focusing on unique domains (as appropriate for MR), not unique unit cells.
+Both lists focus on protein domains for molecular replacement.
+Here, we're also interested in quick screening based on the unit cell parameters,
+so we need PDB IDs that represent **distinct** unit cells,
+not only distinct conformational states.
 
-Like in the original paper, PDB IDs should be selected to represent **distinct** conformational states of the given protein.
+UniProtKB entry names below are useful even if not strictly correct –
+in some cases the name corresponds to only one of the chains in the crystal, or to a homolog.
 
-UniProtKB entry names are useful for cross-checking with the ContaMiner list.
-In some cases the name corresponds to only one of the chains in the crystal, or to a homolog.
-
-Do you see something missing from the list below?
-Feel free to edit it (you should see the [Edit] button when logged to GitHub)
-or email wojdyr@gmail.com.
+Do you see something missing in the list below?
+Feel free to edit it (you should see the [Edit] button when logged to GitHub).
+Or email wojdyr@gmail.com. Or contact authors of the two lists above.
 
 
 #### Affinity, solubility, anti-aggregation tags
