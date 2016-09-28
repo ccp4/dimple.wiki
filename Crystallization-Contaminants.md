@@ -91,7 +91,6 @@ or email wojdyr@gmail.com.
 * `AGAL_ECOLI`
 * `G6PD_ECOLI`
 * `ARGE_ECOLI`
-* `OMPF_ECOLI`
 * `ADH1_YEAST`
 * `PNC1_YEAST`
 * `_STRM5` Phosphate-Binding Protein from Stenotrophomonas maltophilia - 5JK4
