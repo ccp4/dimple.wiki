@@ -3,13 +3,19 @@ A list of crystallization contaminants deposited in PDB that we (plan to) use fo
 The initial version of the list is taken from Table 1 of
 [E. Niedzialkowska et al., Protein Science, 25, 720 (2016)](http://onlinelibrary.wiley.com/doi/10.1002/pro.2861/full).
 We are grateful to the authors for compiling the neat table. Previously, the usually referred to resource
-was [this summary](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=ccp4bb;7fe15483.1006) from ccp4bb.
+was [this summary](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=ccp4bb;7fe15483.1006) from ccp4bb (2010).
+Currently, the ContaMiner project, announced in 2016, maintains much longer
+[list](https://strube.cbrc.kaust.edu.sa/contaminer/contaminants)
+of contaminants, but focusing on unique domains (as appropriate for MR), not unique unit cells.
 
 Like in the original paper, PDB IDs should be selected to represent **distinct** conformational states of the given protein.
 
-UniProtKB entry names are added for easier cross-checking with the [ContaMiner list](https://strube.cbrc.kaust.edu.sa/contaminer/contaminants). The name may correspond to only one of chains if the structure is heteromeric.
+UniProtKB entry names are useful for cross-checking with the ContaMiner list.
+In some cases the name corresponds to only one of the chains in the crystal, or to a homolog.
 
-Anything missing from the list below? Either email wojdyr@gmail.com or edit it yourself. You should see the [Edit] button when logged to GitHub.
+Do you see something missing from the list below?
+Feel free to edit it (you should see the [Edit] button when logged to GitHub)
+or email wojdyr@gmail.com.
 
 
 #### Affinity, solubility, anti-aggregation tags
