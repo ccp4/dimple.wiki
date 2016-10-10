@@ -23,7 +23,6 @@ Or email wojdyr@gmail.com. Or contact authors of the two lists above.
 #### Affinity, solubility, anti-aggregation tags
 
 * `MALE_ECOLI` Maltose-binding protein (MBP) - 1LLS, 1MPB, 3PUW, 3SEU, 4KYC
-* `MALE_ECO57`
 * `GST26_SCHJA` Glutathione-S-transferase (GST) - 4ECB
 * `THIO_ECOLI` Thioredoxin (Trx) - 1F6M, 2AJQ, 2H73, 4HU9, 4X43
 * `NUSA_ECOLI` N-Utilization substance (NusA) - 1U9L, 4MTN
@@ -95,4 +94,4 @@ Or email wojdyr@gmail.com. Or contact authors of the two lists above.
 * `ARGE_ECOLI`
 * `ADH1_YEAST`
 * `PNC1_YEAST`
-* `_STRM5` Phosphate-Binding Protein from Stenotrophomonas maltophilia - 5JK4
+* `B4SL31_STRM5` Alkaline phosphatase - 5JK4
