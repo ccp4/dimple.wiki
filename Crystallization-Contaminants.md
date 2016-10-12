@@ -11,14 +11,16 @@ Both lists focus on protein domains for molecular replacement.
 
 Here, we're also interested in quick screening based on the unit cell parameters.  
 We process this page [automatically](/ccp4/dimple/blob/master/contaminants/prepare.py)
-reading UniProtKB entry names and going:  
-UniProtKB entry ⇨ UniRef clusters ⇨ a set of PDB entries ⇨ filtering ⇨ clustering (complete-linkage) by space group and unit cell.  
-(We also read PDB IDs below to handle the case when they are not included in the SIFTS mapping.)  
-Finally we get this [list of distinct unit cells](/ccp4/dimple/blob/master/contaminants/data.py).
+reading each UniProtKB entry name below and going*:  
+UniProtKB entry ⇨ UniRef cluster ⇨ PDB entries (via SIFTS) ⇨ filtered ⇨  
+⇨ [distinct unit cells](/ccp4/dimple/blob/master/contaminants/data.py)
+clustered (complete-linkage) by space group and unit cell.  
 
-Do you see something missing in the list below?
+\* <sub>Plus handling of some corner cases. So we also read the PDB IDs below to handle the case when they are not included in the SIFTS mapping.</sub>
+
+Do you see a protein missing in the list below?
 Feel free to edit it (you should see the [Edit] button when logged to GitHub).
-Or email wojdyr@gmail.com. Or contact authors of the two lists above.
+Or email wojdyr@gmail.com. Or contact the authors of the two lists above.
 
 
 #### Affinity, solubility, anti-aggregation tags
