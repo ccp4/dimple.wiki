@@ -9,7 +9,7 @@ We are grateful to the authors for compiling neat lists. Previously, the usually
 was [this summary](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=ccp4bb;7fe15483.1006) from ccp4bb (2010).
 Both lists focus on protein domains for molecular replacement.
 
-Here, we're also interested in quick screening based on the unit cell parameters.
+Here, we're also interested in quick screening based on the unit cell parameters.  
 We process this page [automatically](/ccp4/dimple/blob/master/contaminants/prepare.py)
 reading UniProtKB entry names and going:  
 UniProtKB entry ⇨ UniRef clusters ⇨ a set of PDB entries ⇨ filtering ⇨ clustering (complete-linkage) by space group and unit cell.  
