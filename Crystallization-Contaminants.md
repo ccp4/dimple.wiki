@@ -8,12 +8,13 @@ a [list from the ContaMiner project](https://strube.cbrc.kaust.edu.sa/contaminer
 We are grateful to the authors for compiling neat lists. Previously, the usually referred to resource
 was [this summary](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=ccp4bb;7fe15483.1006) from ccp4bb (2010).
 Both lists focus on protein domains for molecular replacement.
-Here, we're also interested in quick screening based on the unit cell parameters,
-so we need PDB IDs that represent **distinct** unit cells,
-not only distinct conformational states.
 
-UniProtKB entry names below are useful even if not strictly correct –
-in some cases the name corresponds to only one of the chains in the crystal, or to a homolog.
+Here, we're also interested in quick screening based on the unit cell parameters.
+We process this page [automatically](/ccp4/dimple/blob/master/contaminants/prepare.py)
+reading UniProtKB entry names and going:  
+UniProtKB entry ⇨ UniRef clusters ⇨ a set of PDB entries ⇨ filtering ⇨ clustering (complete-linkage) by space group and unit cell.  
+(We also read PDB IDs below to handle the case when they are not included in the SIFTS mapping.)  
+Finally we get this [list of distinct unit cells](/ccp4/dimple/blob/master/contaminants/data.py).
 
 Do you see something missing in the list below?
 Feel free to edit it (you should see the [Edit] button when logged to GitHub).
