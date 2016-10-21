@@ -16,7 +16,8 @@ UniProtKB entry ⇨ UniRef cluster ⇨ PDB entries (via SIFTS) ⇨ filtered ⇨
 ⇨ [distinct unit cells](/ccp4/dimple/blob/master/contaminants/data.py)
 clustered (complete-linkage) by space group and unit cell.  
 
-<sup>* We also handle some corner cases. For instance we read the PDB IDs below to add them if they are not yet in the SIFTS mapping.</sup>
+<sup>* We also read the PDB IDs below to add them if they are not yet in the SIFTS mapping,
+and handle other corner cases.</sup>
 
 Do you see a protein missing in the list below?
 Feel free to edit it (you should see the [Edit] button when logged to GitHub)
