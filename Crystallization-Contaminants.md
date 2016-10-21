@@ -2,7 +2,7 @@ A list of crystallization contaminants deposited in PDB that we use for quick sc
 
 * ① a [list  from E. Niedzialkowska *et al.*](http://bioreproducibility.org/pages/protein_purification_artifacts/mr_codes),
 * ② a [list  from the ContaMiner project](https://strube.cbrc.kaust.edu.sa/contaminer/contaminants) and
-* private or ccp4bb communication with crystallographers.
+* communication with crystallographers.
 
 We are grateful to the authors of ① and ② for compiling neat lists. Previously, the usually referred to resource
 was [this summary](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=ccp4bb;7fe15483.1006) from ccp4bb (2010).
