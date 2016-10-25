@@ -4,8 +4,11 @@ A list of crystallization contaminants deposited in PDB that we use for quick sc
 * ② a [list  from the ContaMiner project](https://strube.cbrc.kaust.edu.sa/contaminer/contaminants) and
 * communication with crystallographers.
 
-We are grateful to the authors of ① and ② for compiling neat lists. Previously, the usually referred to resource
+We are grateful to the authors of ① and ② for compiling neat lists.
+Both were published in 2016.
+Previously, the usually referred to resource
 was [this summary](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=ccp4bb;7fe15483.1006) from ccp4bb (2010).
+Note that ② is actively maintained (as of Oct 2016) and is a superset of ①.
 
 Both lists focus on protein domains for molecular replacement.
 Here, we're also interested in quick screening based on the unit cell parameters.
@@ -20,9 +23,9 @@ clustered (complete-linkage) by space group and unit cell.
 and handle other corner cases.</sup>
 
 Do you see a protein missing in the list below?
-Feel free to edit it (you should see the [Edit] button when logged to GitHub)
+Edit it (you should see the [Edit] button when logged to GitHub)
 or [open an issue](/ccp4/dimple/issues).
-Or contact ② – we automatically use also that list.
+Or contact ② – we automatically check that list.
 
 * `MALE_ECOLI` ①② Maltose-binding protein (MBP) - 1LLS, 1MPB, 3PUW, 3SEU, 4KYC
 * `GST26_SCHJA` ①② Glutathione-S-transferase (GST) - 4ECB
