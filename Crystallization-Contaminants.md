@@ -18,20 +18,14 @@ Items in the list below are each from a different UniRef100 cluster and have:
 - description - usually from ① (may refer to a specific domain) or from UniProt
 - PDB IDs - only entries deposited as contaminants (usually co-purified).
 
-We process this page [automatically](/ccp4/dimple/blob/master/contaminants/prepare.py)
-by reading each UniProtKB entry name below and going*:  
+We process this page [automatically](/ccp4/dimple/blob/master/contaminants/prepare.py),
+reading each UniProtKB entry name*:  
 UniProtKB entry ⇨ UniRef cluster ⇨ PDB entries (via SIFTS) ⇨ filtered ⇨  
-⇨ [distinct unit cells](/ccp4/dimple/blob/master/contaminants/data.py)
+⇨ [distinct unit cells](http://ccp4.github.io/dimple/contaminants/tree.html)
 clustered (complete-linkage) by space group and unit cell.  
 
 <sup>* We also read the PDB IDs below to add them if they are not yet in the SIFTS mapping,
 and handle other corner cases.</sup>
-
-It can be [visualized as a tree](http://ccp4.github.io/dimple/contaminants/tree.html).
-
-Do you see a protein missing in the list below?
-Edit it yourself (first login to GitHub) or [open an issue](/ccp4/dimple/issues).
-Or contact ② – we automatically check that list.
 
 * `MALE_ECOLI` ①② Maltose-binding protein (MBP)
 * `GST26_SCHJA` ①② Glutathione-S-transferase (GST)
@@ -101,3 +95,8 @@ Or contact ② – we automatically check that list.
 * `Q9I4D6_PSEAE` probable cysteine hydrolase (YcaC) - 4WGF, 4WH0
 * `PHBP_UNKP` Phosphate-binding protein, DING family (HPBP) - 2V3Q, 3W9W
 * `P83696_ALCXX` Glyceraldehyde-3-phosphate dehydrogenase (GAPDH) - 1OBF
+
+
+Do you see a protein missing in the list below?
+Edit it yourself (first login to GitHub) or [open an issue](/ccp4/dimple/issues).
+Or contact ② – we automatically check that list.
