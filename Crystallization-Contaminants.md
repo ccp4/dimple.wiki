@@ -30,8 +30,7 @@ and handle other corner cases.</sup>
 It can be [visualized as a tree](http://ccp4.github.io/dimple/contaminants/tree.html).
 
 Do you see a protein missing in the list below?
-Edit it (you should see the [Edit] button when logged to GitHub)
-or [open an issue](/ccp4/dimple/issues).
+Edit it yourself (first login to GitHub) or [open an issue](/ccp4/dimple/issues).
 Or contact ② – we automatically check that list.
 
 * `MALE_ECOLI` ①② Maltose-binding protein (MBP)
