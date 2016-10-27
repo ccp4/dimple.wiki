@@ -13,8 +13,10 @@ Note that ② is actively maintained (as of Oct 2016) and is a superset of ①.
 Both lists focus on protein domains for molecular replacement.
 Here, we're also interested in quick screening based on the unit cell parameters.
 
-The list below includes some PDB IDs - these entries were deposited
-as crystallization contaminants (usually co-purified contaminants).
+Items in the list below are each from a different UniRef100 cluster and have:  
+- UniProt name `LIKE_THIS`,
+- description - usually from ① (may refer to a specific domain) or from UniProt
+- PDB IDs - only entries deposited as contaminants (usually co-purified).
 
 We process this page [automatically](/ccp4/dimple/blob/master/contaminants/prepare.py)
 by reading each UniProtKB entry name below and going*:  
@@ -36,27 +38,27 @@ Or contact ② – we automatically check that list.
 * `GST26_SCHJA` ①② Glutathione-S-transferase (GST)
 * `THIO_ECOLI` ①② Thioredoxin (Trx)
 * `NUSA_ECOLI` ①② N-Utilization substance (NusA)
-* `NUSG_ECOLI` ②
+* `NUSG_ECOLI` ② Transcription termination/antitermination protein
 * `SUMO1_HUMAN` ①② Small ubiquitin related modifier 1 (SUMO1)
 * `DHAA_RHORH` ①② Haloalkane dehalogenase
-* `BCCP_ECOLI` ②
+* `BCCP_ECOLI` ② Biotin carboxyl carrier protein BCCP
 * `POLG_TEV` ①② Tobacco etch virus (TEV)
-* `POLG_HRV2` ① Rhinovirus 3C protease
-* `POLG_HRV14` ②
+* `POLG_HRV2` ① Rhinovirus 3C protease (in polyprotein)
+* `POLG_HRV14` ② Rhinovirus genome polyprotein
 * `ULP1_YEAST` ①② SUMO protease C-terminal domain
 * `ENTK_BOVIN` ①② Enterokinase
 * `TRY1_BOVIN` ①② Trypsin
 * `CTRA_BOVIN` ①② Chymotrypsin
-* `THRB_HUMAN` ① Thrombin (active form)
-* `THRB_BOVIN` ②
+* `THRB_HUMAN` ① Thrombin active form (Prothrombin)
+* `THRB_BOVIN` ② Prothrombin
 * `THER_BACTH` ①② Thermolysin
 * `PRTK_ENGAL` ①② Proteinase K
 * `PEPA_PIG` ①② Pepsin
 * `ELNE_HUMAN` ①② Neutrophil elastase
 * `PLMP_GRIFR` ①② LysN Peptidyl-Lys metalloendopeptidase
 * `LYSC_LYSEN` ①② Lysyl endopeptidase
-* `FA10_BOVIN` ① Factor Xa
-* `FA10_HUMAN` ②
+* `FA10_BOVIN` ① Factor Xa (Coagulation factor X)
+* `FA10_HUMAN` ② Factor Xa (Coagulation factor X)
 * `LYSC_CHICK` ①② Lysozyme
 * `DNAS1_BOVIN` ①② DNase protein
 * `ZINT_ECOLI` ①② Metal-binding lipocalin (YodA) - 4TNN
@@ -71,31 +73,31 @@ Or contact ② – we automatically check that list.
 * `SODC_ECOLI` ①② Cu/Zn-superoxide dismutase (Cu/Zn-SODM)
 * `CAT_ECOLX` ①② Chloramphenicol-O-acetyl transferase (CAT)
 * `HFQ_ECOLI` ①② Host factor-I protein (Hfq)
-* `CATE_ECOLI` ②
+* `CATE_ECOLI` ② Catalase HPII
 * `OMPF_ECOLI` ② Porin (OmpF)
 * `CH60_ECOLI` ② GroEL Chaperonin (GROEL)
-* `IPYR_ECOLI` ②
-* `TKT1_ECOLI` ②
-* `KDSA_ECOLI` ②
-* `SLYD_ECOLI` ②
-* `DHSC_ECOLI` ②
-* `ACRB_ECOLI` ②
-* `KPYK1_ECOLI` ②
-* `SYK2_ECOLI` ②
-* `SYA_ECOLI` ②
-* `KATG_ECOLI` ②
-* `BFR_ECOLI` ②
-* `DEGS_ECOLI` ②
+* `IPYR_ECOLI` ② Inorganic pyrophosphatase
+* `TKT1_ECOLI` ② Transketolase 1
+* `KDSA_ECOLI` ② 2-dehydro-3-deoxyphosphooctonate aldolase
+* `SLYD_ECOLI` ② PPIase
+* `DHSC_ECOLI` ② Cytochrome b-556
+* `ACRB_ECOLI` ② Multidrug efflux pump subunit AcrB
+* `KPYK1_ECOLI` ② Pyruvate kinase I
+* `SYK2_ECOLI` ② Lysine-tRNA ligase
+* `SYA_ECOLI` ② Alanine-tRNA ligase
+* `KATG_ECOLI` ② Catalase-peroxidase
+* `BFR_ECOLI` ② Bacterioferritin
+* `DEGS_ECOLI` ② Serine endoprotease DegS
 * `TPIS_ECOLI` ②  Triosephosphate isomerase (tpiA) - 4IOT
-* `GATD_ECOLI` ②
-* `ARCA_ECOLI` ②
-* `LACI_ECOLI` ②
-* `RS15_ECOLI` ②
-* `AGAL_ECOLI` ②
-* `G6PD_ECOLI` ②
-* `ARGE_ECOLI` ②
-* `ADH1_YEAST` ②
-* `PNC1_YEAST` ②
+* `GATD_ECOLI` ② Galactitol-1-phosphate 5-dehydrogenase
+* `ARCA_ECOLI` ② Aerobic respiration control protein ArcA
+* `LACI_ECOLI` ② Lactose operon repressor
+* `RS15_ECOLI` ② 30S ribosomal protein S15
+* `AGAL_ECOLI` ② Alpha-galactosidase
+* `G6PD_ECOLI` ② Glucose-6-phosphate 1-dehydrogenase
+* `ARGE_ECOLI` ② Acetylornithine deacetylase
+* `ADH1_YEAST` ② Alcohol dehydrogenase 1
+* `PNC1_YEAST` ② Nicotinamidase
 * `B4SL31_STRM5` ② Alkaline phosphatase - 5JK4
 * `Q9I4D6_PSEAE` probable cysteine hydrolase (YcaC) - 4WGF, 4WH0
 * `PHBP_UNKP` Phosphate-binding protein, DING family (HPBP) - 2V3Q, 3W9W
