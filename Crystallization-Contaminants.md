@@ -8,7 +8,7 @@ We are grateful to the authors of ① and ② for compiling neat lists.
 Both were published in 2016.
 Previously, the usually referred to resource
 was [this summary](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=ccp4bb;7fe15483.1006) from ccp4bb (2010).
-Note that ② is actively maintained (as of Oct 2016) and is a superset of ①.
+Note that ② is actively maintained (as of 2017) and is a superset of ①.
 
 Both lists focus on protein domains for molecular replacement.
 Here, we're also interested in quick screening based on the unit cell parameters.
@@ -93,6 +93,7 @@ and handle other corner cases.</sup>
 * `PNC1_YEAST` ② Nicotinamidase
 * `B4SL31_STRM5` ② Alkaline phosphatase - 5JK4
 * `Q9I4D6_PSEAE` probable cysteine hydrolase (YcaC) - 4WGF, 4WH0
+* `YCAC_ECOLI` ② Probable hydrolase YcaC
 * `PHBP_UNKP` Phosphate-binding protein, DING family (HPBP) - 2V3Q, 3W9W
 * `P83696_ALCXX` Glyceraldehyde-3-phosphate dehydrogenase (GAPDH) - 1OBF
 
