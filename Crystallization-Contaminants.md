@@ -96,7 +96,10 @@ and handle other corner cases.</sup>
 * `YCAC_ECOLI` ② Probable hydrolase YcaC
 * `PHBP_UNKP` Phosphate-binding protein, DING family (HPBP) - 2V3Q, 3W9W
 * `P83696_ALCXX` Glyceraldehyde-3-phosphate dehydrogenase (GAPDH) - 1OBF
-
+* `G3P1_ECOLI` ② Glyceraldehyde-3-phosphate dehydrogenase A
+* `IDH_ECOLI` ② Isocitrate dehydrogenase (NADP)
+* `CYNS_SERP5` ② Cyanate hydratase
+* `S0AKJ8_SERPL` ② Glycerol dehydrogenase DhaD
 
 Do you see a protein missing in the list below?
 Edit it yourself (first login to GitHub) or [open an issue](/ccp4/dimple/issues).
