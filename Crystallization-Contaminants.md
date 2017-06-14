@@ -45,7 +45,7 @@ and handle other corner cases.</sup>
 * `THRB_HUMAN` ① Thrombin active form (Prothrombin)
 * `THRB_BOVIN` ② Prothrombin
 * `THER_BACTH` ①② Thermolysin
-* `PRTK_ENGAL` ①② Proteinase K
+* `PRTK_PARAQ` ①② Proteinase K
 * `PEPA_PIG` ①② Pepsin
 * `ELNE_HUMAN` ①② Neutrophil elastase
 * `PLMP_GRIFR` ①② LysN Peptidyl-Lys metalloendopeptidase
