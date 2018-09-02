@@ -103,6 +103,9 @@ and handle other corner cases.</sup>
 * `IDH_ECOLI` ② Isocitrate dehydrogenase (NADP)
 * `CYNS_SERP5` ② Cyanate hydratase
 * `S0AKJ8_SERPL` ② Glycerol dehydrogenase DhaD
+* `DPS_ECOLI` ② DNA protection during starvation protein
+* `NAGB_ECOLI` ② Glucosamine-6-phosphate deaminase
+* `A0A140N6S1_ECOBD` ② Gab protein - 2R6S
 
 Do you see a protein missing in the list below?
 Contact ② – we automatically check that list.
