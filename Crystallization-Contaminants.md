@@ -1,17 +1,20 @@
-A list of crystallization contaminants deposited in PDB that we use for quick screening, based on:
+A list of crystallization contaminants deposited in PDB that we use for quick
+screening. It is derived from the
+[ContaBase](https://strube.cbrc.kaust.edu.sa/contaminer/contaminants),
+which is maintained at StruBE as a part of the ContaMiner project.
 
-* ① a [list  from E. Niedzialkowska *et al.*](http://bioreproducibility.org/pages/protein_purification_artifacts/mr_codes),
-* ② a [list  from the ContaMiner project](https://strube.cbrc.kaust.edu.sa/contaminer/contaminants) and
+Initially, our list was based on:
+* ① a [list from E. Niedzialkowska *et al.*](http://bioreproducibility.org/pages/protein_purification_artifacts/mr_codes),
+* ② a [list from the ContaMiner project](https://strube.cbrc.kaust.edu.sa/contaminer/contaminants) and
 * communication with crystallographers.
 
-We are grateful to the authors of ① and ② for compiling neat lists.
-Both were published in 2016.
-Previously, the usually referred to resource
+Both ①  and ②  were were published in 2016.
+Before that the usually referred to resource
 was [this summary](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A2=ccp4bb;7fe15483.1006) from ccp4bb (2010).
-Note that ② is actively maintained (as of 2017) and is a superset of ①.
+As of 2018 ② is actively maintained and is a superset of ①.
 
-Both lists focus on protein domains for molecular replacement.
-Here, we're also interested in quick screening based on the unit cell parameters.
+Contaminer focuses on protein domains for molecular replacement.
+In Dimple we only do quick screening based on the unit cell parameters.
 
 Items in the list below are each from a different UniRef100 cluster and have:  
 - UniProt name `LIKE_THIS`,
@@ -102,5 +105,6 @@ and handle other corner cases.</sup>
 * `S0AKJ8_SERPL` ② Glycerol dehydrogenase DhaD
 
 Do you see a protein missing in the list below?
-Edit it yourself (first login to GitHub) or [open an issue](/ccp4/dimple/issues).
-Or contact ② – we automatically check that list.
+Contact ② – we automatically check that list.
+If you would like to improve something specific to Dimple:
+[open a new issue](/ccp4/dimple/issues).
