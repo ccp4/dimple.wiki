@@ -102,7 +102,7 @@ and handle other corner cases.</sup>
 * `G3P1_ECOLI` ② Glyceraldehyde-3-phosphate dehydrogenase A
 * `IDH_ECOLI` ② Isocitrate dehydrogenase (NADP)
 * `CYNS_SERP5` ② Cyanate hydratase
-* `S0AKJ8_SERPL` ② Glycerol dehydrogenase DhaD
+* `S0AKJ8_SERPL` ② Glycerol dehydrogenase DhaD - 4MCA
 * `DPS_ECOLI` ② DNA protection during starvation protein
 * `NAGB_ECOLI` ② Glucosamine-6-phosphate deaminase
 * `A0A140N6S1_ECOBD` ② Gab protein - 2R6S
